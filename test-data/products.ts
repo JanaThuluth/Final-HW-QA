@@ -1,0 +1,1 @@
+// This file contains test data for products in Playwright tests.
